@@ -1,16 +1,10 @@
-
-
 [
-{
-  "email": "usuario@example.com",
-  "senha": "SenhaFicticia123!"
-
-},
-
-{
-  "email": "usuario2@example.com",
-  "senha": "SenhaFicticia456!"
-}
-
-
+  {
+    "email": "usuario@teste.com",
+    "senha": "user123"
+  },
+  {
+    "email": "admin@biblioteca.com",
+    "senha": "admin123"
+  }
 ]

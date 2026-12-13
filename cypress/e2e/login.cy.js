@@ -1,5 +1,5 @@
 /// <reference types="cypress"/>
-const user = [{ email: Cypress.env('TEST_USER_EMAIL'), senha: Cypress.env('TEST_USER_PASSWORD') }]
+import user from '../fixtures/usuario.json'
 describe('Funcionalidade: Login', () => {
 
   beforeEach(() => {
@@ -15,10 +15,12 @@ describe('Funcionalidade: Login', () => {
 
     it('Deve fazer login com sucesso - Usando comando customizado', () => {
         cy.login(user[0].email, user[0].senha)
+        cy.location('pathname').should('eq', '/dashboard.html')
     });
 
     it('Deve fazer login com sucesso com conta Admin - Usando comando customizado', () => {
-        cy.login(Cypress.env('TEST_ADMIN_EMAIL'), Cypress.env('TEST_ADMIN_PASSWORD'))
+        cy.login(user[1].email, user[1].senha)
+        cy.location('pathname').should('eq', '/admin-dashboard.html')
     });
 
     it('Deve fazer login com sucesso - Usando importação da massa de dados', () => {
