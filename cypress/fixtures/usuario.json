@@ -1,0 +1,16 @@
+
+
+[
+{
+  "email": "usuario@example.com",
+  "senha": "SenhaFicticia123!"
+
+},
+
+{
+  "email": "usuario2@example.com",
+  "senha": "SenhaFicticia456!"
+}
+
+
+]
